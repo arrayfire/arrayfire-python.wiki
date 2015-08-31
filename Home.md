@@ -33,4 +33,4 @@ To allow DLL detection for all users, it needs to be added to the system PATH va
     - Windows 7: Open the Start Menu and Right Click on "Computer". Then choose Properties and click "Advanced System Settings"
 2. In Advanced System Settings window, click on Advanced tab
 3. Click on Environment Variables, then under System Variables, find PATH, and click on it.
-4. In edit mode, append %AF_PATH%/lib. NOTE: Ensure that there is a semi-colon separating %AF_PATH%/lib from any existing content (e.g. EXISTING_PATHS;%AF_PATH%/lib;) otherwise other software may not function correctly.
+4. In edit mode, append `%AF_PATH%/lib`. NOTE: Ensure that there is a semi-colon separating `%AF_PATH%/lib` from any existing content (e.g. `EXISTING_PATHS;%AF_PATH%/lib;`) otherwise other software may not function correctly.
