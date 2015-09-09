@@ -1,8 +1,13 @@
 Welcome to the arrayfire-python wiki!
 
-## Building the ArrayFire library
+## Getting ArrayFire Libraries
 
-Please refer to [this wiki](https://github.com/arrayfire/arrayfire/wiki) for build instructions. If you are facing any problems with the ArrayFire library, raise an issue [over here](https://github.com/arrayfire/arrayfire/issues)
+You can get ArrayFire libraries using one of the following methods:
+
+1. [ArrayFire Installers](http://arrayfire.com/download/)
+2. [Build from source](https://github.com/arrayfire/arrayfire)
+    - Please refer to [this wiki](https://github.com/arrayfire/arrayfire/wiki) for build instructions. 
+    - If you are facing any problems with the ArrayFire library, raise an issue [over here](https://github.com/arrayfire/arrayfire/issues)
 
 ## Setting the environment variables
 
