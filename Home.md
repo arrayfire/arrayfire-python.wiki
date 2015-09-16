@@ -21,7 +21,7 @@ export LD_LIBRARY_PATH=/path/to/arrayfire/lib:$LD_LIBRARY_PATH
 
 If you are using CUDA, please add the following line as well
 ```
-export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/path/to/cuda/nvvm/lib64
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/path/to/cuda/lib64:/path/to/cuda/nvvm/lib64
 ```
 
 You can put this in your `~/.bashrc` or the equivalent file to make it persistent.
@@ -34,7 +34,7 @@ export DYLD_LIBRARY_PATH=/path/to/arrayfire/lib:$DYLD_LIBRARY_PATH
 
 If you are using CUDA, please add the following line as well
 ```
-export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/path/to/cuda/nvvm/lib
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/path/to/cuda/lib:/path/to/cuda/nvvm/lib
 ```
 
 You can put this in your `~/.bashrc` or the equivalent file to make it persistent.
