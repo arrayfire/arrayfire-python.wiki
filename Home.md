@@ -19,12 +19,22 @@ If you have not installed the ArrayFire library in your system paths, please mak
 export LD_LIBRARY_PATH=/path/to/arrayfire/lib:$LD_LIBRARY_PATH
 ```
 
+If you are using CUDA, please add the following line as well
+```
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/path/to/cuda/nvvm/lib64
+```
+
 You can put this in your `~/.bashrc` or the equivalent file to make it persistent.
 
 #### On OSX
 
 ```
 export DYLD_LIBRARY_PATH=/path/to/arrayfire/lib:$DYLD_LIBRARY_PATH
+```
+
+If you are using CUDA, please add the following line as well
+```
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/path/to/cuda/nvvm/lib
 ```
 
 You can put this in your `~/.bashrc` or the equivalent file to make it persistent.
@@ -39,3 +49,4 @@ To allow DLL detection for all users, it needs to be added to the system PATH va
 2. In Advanced System Settings window, click on Advanced tab
 3. Click on Environment Variables, then under System Variables, find PATH, and click on it.
 4. In edit mode, append `%AF_PATH%/lib`. NOTE: Ensure that there is a semi-colon separating `%AF_PATH%/lib` from any existing content (e.g. `EXISTING_PATHS;%AF_PATH%/lib;`) otherwise other software may not function correctly.
+4. If using CUDA, append `%CUDA_PATH%/nvvm/bin` to the `PATH` as mentioned above.
