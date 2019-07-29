@@ -18,6 +18,10 @@ If you have not installed the ArrayFire library in your system paths, please mak
 ```
 export LD_LIBRARY_PATH=/path/to/arrayfire/lib:$LD_LIBRARY_PATH
 ```
+on a 64-bit system, the following may be necessary instead:
+```
+export LD_LIBRARY_PATH=/path/to/arrayfire/lib64:$LD_LIBRARY_PATH
+```
 
 If you are using CUDA, please add the following line as well
 ```
